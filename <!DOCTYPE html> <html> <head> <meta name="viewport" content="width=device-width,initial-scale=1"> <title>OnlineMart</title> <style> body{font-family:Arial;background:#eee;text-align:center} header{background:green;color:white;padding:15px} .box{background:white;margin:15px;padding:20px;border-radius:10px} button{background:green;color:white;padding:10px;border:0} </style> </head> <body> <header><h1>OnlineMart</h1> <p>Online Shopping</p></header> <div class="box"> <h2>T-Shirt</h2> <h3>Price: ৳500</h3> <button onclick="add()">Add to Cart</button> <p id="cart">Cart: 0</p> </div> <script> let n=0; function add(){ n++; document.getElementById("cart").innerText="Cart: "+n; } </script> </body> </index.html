@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OnlineMart</title>
+<style>
+body{font-family:Arial;background:#eee;text-align:center}
+header{background:green;color:white;padding:15px}
+.box{background:white;margin:15px;padding:20px;border-radius:10px}
+button{background:green;color:white;padding:10px;border:0}
+</style>
+</head>
+<body>
+<header><h1>OnlineMart</h1>
+<p>Online Shopping</p></header>
+<div class="box">
+<h2>T-Shirt</h2>
+<h3>Price: ৳500</h3>
+<button onclick="add()">Add to Cart</button>
+<p id="cart">Cart: 0</p>
+</div>
+<script>
+let n=0;
+function add(){
+n++;
+document.getElementById("cart").innerText="Cart: "+n;
+}
+</script>
+</body>
+</html>
